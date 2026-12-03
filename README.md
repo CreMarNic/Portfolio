@@ -69,6 +69,6 @@ Any static host works (GitHub Pages, Netlify, Vercel, Cloudflare Pages, etc.). D
 ## Project images
 
 - `images/music-movies-blog.png` - supplied screenshot of About Music in Movies Blog.
-- `images/ecommerce-shop.png` - supplied screenshot of Ecommerce Shop.
+- `images/ecommerce-shop.png` - shopping interface preview for EcomMicroservices; the interface retains the EcommerceShop branding.
 - `images/fittimer.png` - supplied screenshot of FitTimer.
 - `images/task-manager.svg` - Task Manager board illustration.
